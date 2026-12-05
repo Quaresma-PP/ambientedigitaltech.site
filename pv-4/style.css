@@ -1,16 +1,16 @@
 :root {
-    --primary-color: #9a6f0a;
-    --primary-hover: #7a5607;
+    --primary-color: #1d4ed8;
+    --primary-hover: #1e3a8a;
     --secondary-color: #e53e3e;
-    --bg-accent: #f3e7c8;
+    --bg-accent: #eef7f2;
     --text-dark: #1a202c;
     --text-medium: #4a5568;
     --text-light: #718096;
     --border-color: #e2e8f0;
     --bg-white: #ffffff;
-    --bg-gray: #efe3c2;
-    --star-color: #f59e0b;
-    --success-green: #9a6f0a;
+    --bg-gray: #f4f8f6;
+    --star-color: #3b82f6;
+    --success-green: #1d4ed8;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -18,7 +18,7 @@
 body {
     font-family: 'Poppins', sans-serif;
     color: var(--text-dark);
-    background: #f6eedb;
+    background: #ffffff;
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
 }
@@ -396,12 +396,12 @@ body {
 }
 
 /* ===== Botão verde ===== */
-.cta-btn.green { background: #9a6f0a; }
-.cta-btn.green:hover { background: #9a6f0a; }
+.cta-btn.green { background: #1d4ed8; }
+.cta-btn.green:hover { background: #1d4ed8; }
 
 /* ===== Bloco de oferta (igual ao da página de vendas) ===== */
 .pv-offer {
-    background: #faf6ea;
+    background: #f4f8f6;
     border-radius: 12px;
     padding: 28px 24px;
     margin: 28px 0;
