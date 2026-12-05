@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>123shop — Loja de variedades em Guarulhos/SP</title>
+<meta name="description" content="123shop Ecommerce LTDA: loja de variedades em Guarulhos/SP desde 1996, com venda online para todo o Brasil.">
+<link rel="icon" href="favicon.ico">
+<style>
+:root{--c:#1f5eff;--c-dark:#1644b8;--c-soft:#e9efff;--c-mid:#c0d2ff;--on-c:#fff;--ink:#14171c;--ink-2:#4b5361;--muted:#6b7280;--line:#e4e7ec;--bg:#fff;--bg-2:#f6f7f9;--r:14px;--r-sm:10px;--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{color:var(--ink);background:var(--bg);margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:var(--c-dark)}
+h1,h2,h3{letter-spacing:-.015em;color:var(--ink);margin:0 0 .5em;line-height:1.18}
+h1{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:750}
+h2{font-size:clamp(1.55rem,3vw,2.2rem);font-weight:720}
+h3{font-size:1.12rem;font-weight:680}
+p{margin:0 0 1em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{background:var(--ink);color:#fff;z-index:100;border-radius:8px;padding:8px 14px;position:absolute;top:8px;left:-999px}
+.skip:focus{left:12px}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px;border-radius:6px}
+.eyebrow{letter-spacing:.09em;text-transform:uppercase;color:var(--c-dark);background:var(--c-soft);border-radius:999px;margin-bottom:16px;padding:5px 12px;font-size:.8rem;font-weight:700;display:inline-block}
+.lead{color:var(--ink-2);max-width:62ch;font-size:1.14rem}
+.btn{border:2px solid var(--c);background:var(--c);min-height:48px;color:var(--on-c);cursor:pointer;border-radius:999px;justify-content:center;align-items:center;gap:10px;padding:0 22px;font-size:1rem;font-weight:680;text-decoration:none;transition:background .18s,border-color .18s,box-shadow .18s;display:inline-flex}
+.btn:hover{background:var(--c-dark);border-color:var(--c-dark);box-shadow:0 8px 22px -10px var(--c)}
+.btn.ghost{color:var(--c-dark);border-color:var(--c-mid);background:0 0}
+.btn.ghost:hover{background:var(--c-soft);border-color:var(--c);box-shadow:none}
+.actions{flex-wrap:wrap;gap:12px;display:flex}
+.top{z-index:50;-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);background:#fffffff0;position:sticky;top:0}
+.top .wrap{align-items:center;gap:20px;min-height:70px;display:flex}
+.brand{min-width:0;color:var(--ink);letter-spacing:-.01em;align-items:center;gap:10px;font-size:1.12rem;font-weight:760;text-decoration:none;display:flex}
+.brand i{background:var(--c);width:34px;height:34px;color:var(--on-c);border-radius:10px;place-items:center;font-size:1rem;font-style:normal;font-weight:800;display:grid}
+.nav{align-items:center;gap:4px;margin-left:auto;display:flex}
+.nav a{color:var(--ink-2);border-radius:8px;padding:10px 12px;font-size:.97rem;font-weight:560;text-decoration:none}
+.nav a:hover,.nav a[aria-current=page]{color:var(--c-dark);background:var(--c-soft)}
+.nav .btn{min-height:42px;color:var(--on-c);margin-left:8px;padding:0 18px}
+.nav .btn:hover{color:var(--on-c);background:var(--c-dark)}
+.menu{border:1px solid var(--line);cursor:pointer;width:46px;height:46px;color:var(--ink);background:0 0;border-radius:10px;margin-left:auto;display:none}
+.menu svg{width:22px;height:22px;margin:auto}
+@media (max-width:860px){
+  .menu{place-items:center;display:grid}
+  .nav{border-bottom:1px solid var(--line);background:#fff;flex-direction:column;align-items:stretch;gap:2px;padding:10px 20px 18px;display:none;position:absolute;top:70px;left:0;right:0;box-shadow:0 18px 30px -24px #00000059}
+  .nav.open{display:flex}
+  .nav a{padding:13px 10px}
+  .nav .btn{margin:8px 0 0}
+}
+section{padding:76px 0}
+section.alt{background:var(--bg-2)}
+.head{max-width:720px;margin-bottom:38px}
+.grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;display:grid}
+.card{border:1px solid var(--line);border-radius:var(--r);background:#fff;padding:26px}
+.card p{color:var(--ink-2);margin:0}
+.hero-photo{border-radius:var(--r);aspect-ratio:4/3;background:var(--c-soft);overflow:hidden;box-shadow:0 30px 60px -40px #14171c80}
+.hero-photo img{object-fit:cover;width:100%;height:100%}
+.sobre-photo{border-radius:var(--r);aspect-ratio:16/10;background:var(--c-soft);margin-bottom:18px;overflow:hidden}
+.sobre-photo img{object-fit:cover;width:100%;height:100%}
+.hero{background:linear-gradient(180deg,var(--c-soft),#fff 78%);padding:72px 0 64px}
+.hero .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);align-items:center;gap:44px;display:grid}
+.hero .lead{margin-bottom:28px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero{padding:48px 0}}
+.steps{counter-reset:s;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;display:grid}
+.step{border-radius:var(--r);border:1px solid var(--line);background:#fff;padding:26px 24px 24px;position:relative}
+.step:before{counter-increment:s;content:counter(s);background:var(--c);width:36px;height:36px;color:var(--on-c);border-radius:50%;place-items:center;margin-bottom:14px;font-weight:750;display:grid}
+.step p{color:var(--ink-2);margin:0}
+.split{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start;gap:40px;display:grid}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.list{margin:0;padding:0;list-style:none}
+.list li{border-top:1px solid var(--line);gap:12px;padding:12px 0;display:flex}
+.list li:first-child{border-top:0}
+.list svg{width:20px;height:20px;color:var(--c);flex:none;margin-top:4px}
+.faq{max-width:820px}
+.faq details{border:1px solid var(--line);border-radius:var(--r-sm);background:#fff;margin-bottom:10px}
+.faq summary{cursor:pointer;padding:18px 52px 18px 20px;font-weight:640;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--c-dark);font-size:1.4rem;transition:transform .2s;position:absolute;top:50%;right:20px;transform:translateY(-50%)}
+.faq details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{color:var(--ink-2);margin:0;padding:0 20px 18px}
+.cta{background:var(--c-dark);color:#fff;border-radius:22px;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding:48px;display:flex}
+.cta h2{color:#fff;margin:0 0 6px}
+.cta p{color:#ffffffd9;margin:0}
+.cta .btn{color:var(--c-dark);background:#fff;border-color:#fff}
+.cta .btn:hover{background:var(--c-soft);border-color:var(--c-soft)}
+@media (max-width:600px){.cta{padding:32px 24px}.btn{white-space:normal;text-align:center}}
+.foot{color:#c7ccd4;background:#0f1216;padding:56px 0 28px}
+.foot a{color:#e7eaf0;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot .cols{grid-template-columns:1.3fr 1fr .8fr;gap:32px;display:grid}
+@media (max-width:860px){.foot .cols{grid-template-columns:1fr}}
+.foot h3{color:#fff;margin-bottom:12px;font-size:1rem}
+.foot p,.foot li{margin:0 0 8px;font-size:.95rem}
+.foot ul{margin:0;padding:0;list-style:none}
+.foot .legal{color:#9aa1ad;border-top:1px solid #ffffff1f;margin-top:36px;padding-top:20px;font-size:.88rem}
+.foot .cred{color:#6a7079;margin-top:8px;font-size:.78rem}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="123shop — página inicial"><i aria-hidden="true">1</i>123shop</a>
+    <button class="menu" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="#inicio" aria-current="page">Início</a>
+      <a href="#sobre">Sobre a 123shop</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#perguntas">Dúvidas</a>
+      <a href="mailto:suporte123shop@gmail.com">Contato</a>
+      <a class="btn" href="mailto:suporte123shop@gmail.com">Falar com o atendimento</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">123shop Ecommerce LTDA</span>
+        <h1>Uma loja de variedades com tudo em um só lugar</h1>
+        <p class="lead">Desde 1996 em Guarulhos/SP, a 123shop reúne produtos para casa, obra, tecnologia, veículos, moda, lazer e muito mais, com venda pela internet para todo o Brasil.</p>
+        <div class="actions">
+          <a class="btn" href="#produtos">Ver o que vendemos</a>
+          <a class="btn ghost" href="mailto:suporte123shop@gmail.com">Falar com o atendimento</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="site/img/capa.jpg" alt="Interior de loja moderna" width="800" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="alt">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Sobre a empresa</span>
+        <h2>Sobre a 123shop</h2>
+        <div class="sobre-photo">
+          <img src="site/img/sobre.jpg" alt="Clientes escolhendo produtos em uma loja" width="640" height="400" loading="lazy">
+        </div>
+        <p>A 123shop Ecommerce LTDA, inscrita no CNPJ nº 01.376.406/0001-36, é uma empresa brasileira fundada em 1996 em Guarulhos/SP. Nossa atividade principal é o comércio de variedades.</p>
+        <p>Ao longo dos anos ampliamos nosso catálogo para dezenas de segmentos do varejo, sempre com produtos novos, preço justo e atendimento próximo.</p>
+        <p>Cuidamos da venda, do processamento dos pedidos, do atendimento ao cliente e do acompanhamento da entrega.</p>
+      </div>
+      <ul class="list" aria-label="Informações da empresa">
+        <li><span>📄</span><span><strong>123shop Ecommerce LTDA</strong> · CNPJ 01.376.406/0001-36</span></li>
+        <li><span>📍</span><span>Avenida Martins Júnior, 2162, Galpão 2, Box 004, Jardim Bela Vista — Guarulhos/SP · CEP 07141-000</span></li>
+        <li><span>📞</span><span>Telefone: <a href="tel:+551124111373">(11) 2411-1373</a></span></li>
+        <li><span>✉️</span><span>E-mail: <a href="mailto:suporte123shop@gmail.com">suporte123shop@gmail.com</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="produtos">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">O que fazemos</span>
+        <h2>Nossas categorias de produtos</h2>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>Casa e utilidades</h3><p>Utilidades domésticas, artigos de cama, mesa e banho, colchões, móveis e decoração.</p></div>
+        <div class="card"><h3>Construção e reforma</h3><p>Ferragens, ferramentas, material elétrico, hidráulico, tintas e materiais de construção.</p></div>
+        <div class="card"><h3>Tecnologia</h3><p>Informática, telefonia, eletrodomésticos, áudio, vídeo e suas peças e acessórios.</p></div>
+        <div class="card"><h3>Veículos</h3><p>Peças e acessórios novos para carros, motos e motonetas.</p></div>
+        <div class="card"><h3>Moda e acessórios</h3><p>Roupas, calçados, bolsas, bijuterias e relógios.</p></div>
+        <div class="card"><h3>Óculos</h3><p>Óculos de sol, armações e acessórios para óculos, para todos os estilos.</p></div>
+        <div class="card"><h3>Lazer e esporte</h3><p>Brinquedos, artigos esportivos, bicicletas, camping e instrumentos musicais.</p></div>
+        <div class="card"><h3>Beleza e saúde</h3><p>Cosméticos, perfumaria, higiene pessoal e artigos médicos e ortopédicos.</p></div>
+        <div class="card"><h3>Papelaria e presentes</h3><p>Livros, revistas, papelaria, suvenires, artesanato e artigos para animais.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Da escolha do produto até a entrega</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Escolha</h3><p>Cada produto tem uma página com fotos, características, preço e condições de compra.</p></div>
+        <div class="step"><h3>Pedido</h3><p>O cliente conclui a compra pela página do produto, com pagamento seguro.</p></div>
+        <div class="step"><h3>Separação</h3><p>Após a confirmação do pagamento, nossa equipe em Guarulhos separa e embala o pedido.</p></div>
+        <div class="step"><h3>Envio e acompanhamento</h3><p>O pedido segue pelos Correios, transportadora ou parceiro logístico, e acompanhamos até a entrega.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="perguntas">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Dúvidas</span>
+        <h2>Perguntas frequentes</h2>
+      </div>
+      <div class="faq">
+        <details><summary>O que a 123shop vende?</summary><p>A 123shop é uma loja de variedades. Trabalhamos com produtos de muitas categorias: casa, construção, tecnologia, peças para veículos, moda, lazer, beleza, papelaria e outros.</p></details>
+        <details><summary>Quem é responsável pela venda?</summary><p>A 123shop Ecommerce LTDA, CNPJ 01.376.406/0001-36, é responsável pela venda dos produtos apresentados em suas páginas e pelo atendimento ao cliente.</p></details>
+        <details><summary>Onde fica a empresa?</summary><p>Estamos em Guarulhos/SP, na Avenida Martins Júnior, 2162, Galpão 2, Box 004, Jardim Bela Vista.</p></details>
+        <details><summary>Quem realiza a entrega?</summary><p>A entrega pode ser feita pelos Correios, transportadoras ou parceiros logísticos. A 123shop acompanha o pedido e presta o atendimento necessário.</p></details>
+        <details><summary>Como posso acompanhar meu pedido?</summary><p>As informações de acompanhamento são enviadas pelos dados de contato informados na compra.</p></details>
+        <details><summary>Como funcionam trocas e devoluções?</summary><p>As solicitações seguem a política de trocas da 123shop e o Código de Defesa do Consumidor. Fale com o atendimento informando os dados do pedido.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Precisa de atendimento?</h2>
+          <p>Fale com a 123shop para tirar dúvidas sobre produtos, pedidos ou entregas.</p>
+        </div>
+        <a class="btn" href="mailto:suporte123shop@gmail.com">Entrar em contato</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>123shop Ecommerce LTDA — CNPJ 01.376.406/0001-36</h3>
+        <p>Loja de variedades em Guarulhos/SP desde 1996, com venda online para todo o Brasil.</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li>Telefone: <a href="tel:+551124111373">(11) 2411-1373</a></li>
+          <li>E-mail: <a href="mailto:suporte123shop@gmail.com">suporte123shop@gmail.com</a></li>
+          <li>Av. Martins Júnior, 2162, Galpão 2, Box 004, Jardim Bela Vista</li>
+          <li>Guarulhos/SP · CEP 07141-000</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Institucional</h3>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="mailto:suporte123shop@gmail.com">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© 2026 123shop Ecommerce LTDA. Todos os direitos reservados.</div>
+    <div class="cred">Imagens ilustrativas: Andrew Patrick Photo, Ron Lach (Pexels).</div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menu-btn');
+    var nav = document.getElementById('menu');
+    function setOpen(open) {
+      nav.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    }
+    btn.addEventListener('click', function () {
+      setOpen(!nav.classList.contains('open'));
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+  })();
+</script>
+</body>
+</html>
